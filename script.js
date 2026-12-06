@@ -157,7 +157,107 @@ const translations = {
   teaser_refer_desc: { en: "Earn €15 credit for every friend who books.", nl: "Verdien €15 tegoed voor elke vriend die boekt.", es: "Gana €15 de crédito por cada amigo que reserve." },
   teaser_refer_btn: { en: "Refer Now", nl: "Verwijs Nu", es: "Refiere Ahora" },
 
-  footer_text: { en: "Serving Amsterdam, Netherlands 🐾", nl: "Actief in Amsterdam, Nederland 🐾", es: "Sirviendo a Ámsterdam, Países Bajos 🐾" }
+  footer_text: { en: "Serving Amsterdam, Netherlands 🐾", nl: "Actief in Amsterdam, Nederland 🐾", es: "Sirviendo a Ámsterdam, Países Bajos 🐾" },
+
+  availability_popup_heading: { en: "December Bookings Are Closed", nl: "December is volgeboekt", es: "Las reservas de diciembre están cerradas" },
+  availability_popup_body: { en: "I am not accepting new requests from December 3rd to January 4th. January spots are filling up, so reach out now to reserve yours. We can't wait to care for your pets in the new year!", nl: "Ik neem geen nieuwe aanvragen aan van 3 december tot 4 januari. Plekken voor januari vullen snel, dus neem nu contact op om uw plek te reserveren. Ik kan niet wachten om in het nieuwe jaar weer voor uw huisdieren te zorgen!", es: "No estoy aceptando nuevas solicitudes del 3 de diciembre al 4 de enero. Los espacios de enero se están llenando, así que contáctame ahora para reservar el tuyo. ¡Estoy deseando cuidar de tus mascotas en el nuevo año!" },
+  availability_popup_btn: { en: "Got It", nl: "Begrepen", es: "Entendido" },
+  availability_popup_close: { en: "Close", nl: "Sluiten", es: "Cerrar" },
+
+  back_home_btn: { en: "Back to Home", nl: "Terug naar Home", es: "Volver al Inicio" },
+  optional_tag: { en: "(Optional)", nl: "(Optioneel)", es: "(Opcional)" },
+
+  intake_label_name: { en: "Name", nl: "Naam", es: "Nombre" },
+  intake_placeholder_name: { en: "Your full name", nl: "Je volledige naam", es: "Tu nombre completo" },
+  intake_label_phone: { en: "Phone or WhatsApp", nl: "Telefoon of WhatsApp", es: "Teléfono o WhatsApp" },
+  intake_placeholder_phone: { en: "Your phone or WhatsApp number", nl: "Je telefoon of WhatsApp nummer", es: "Tu número de teléfono o WhatsApp" },
+  intake_label_email: { en: "Email", nl: "Email", es: "Correo Electrónico" },
+  intake_placeholder_email: { en: "you@example.com", nl: "jij@voorbeeld.nl", es: "tu@ejemplo.com" },
+  intake_label_service: { en: "Service Needed", nl: "Gewenste Dienst", es: "Servicio Necesario" },
+  intake_option_select: { en: "Please choose", nl: "Maak een keuze", es: "Por favor elige" },
+  intake_label_start_date: { en: "Start Date", nl: "Startdatum", es: "Fecha de Inicio" },
+  intake_label_end_date: { en: "End Date", nl: "Einddatum", es: "Fecha de Finalización" },
+  intake_label_request_notes: { en: "Anything Else", nl: "Nog Iets Anders", es: "Algo Más" },
+  intake_placeholder_request_notes: { en: "Share any extra details about your request", nl: "Deel extra details over je aanvraag", es: "Comparte cualquier detalle adicional sobre tu solicitud" },
+  intake_agree_data: { en: "I consent to De Dierenclub storing these details to provide care for my pet", nl: "Ik ga ermee akkoord dat De Dierenclub deze gegevens bewaart om voor mijn huisdier te zorgen", es: "Doy mi consentimiento para que De Dierenclub guarde estos datos para cuidar de mi mascota" },
+  intake_sending: { en: "Sending...", nl: "Versturen...", es: "Enviando..." },
+  intake_error: { en: "Something went wrong. Please try again or email me directly at stephanie@dedierenclub.nl.", nl: "Er ging iets mis. Probeer het opnieuw of mail me rechtstreeks op stephanie@dedierenclub.nl.", es: "Algo salió mal. Inténtalo de nuevo o escríbeme directamente a stephanie@dedierenclub.nl." },
+
+  newclient_hero_eyebrow: { en: "New Client", nl: "Nieuwe Klant", es: "Cliente Nuevo" },
+  newclient_hero_title: { en: "New Client Intake", nl: "Intake Nieuwe Klant", es: "Formulario de Cliente Nuevo" },
+  newclient_hero_lede: { en: "Tell me about you and your pet so your first booking goes smoothly.", nl: "Vertel me over jou en je huisdier zodat je eerste boeking soepel verloopt.", es: "Cuéntame sobre ti y tu mascota para que tu primera reserva sea perfecta." },
+
+  newclient_section_about_you: { en: "About You", nl: "Over Jou", es: "Sobre Ti" },
+  newclient_section_about_pet: { en: "About Your Pet", nl: "Over Je Huisdier", es: "Sobre Tu Mascota" },
+  newclient_section_health: { en: "Health and Care", nl: "Gezondheid en Verzorging", es: "Salud y Cuidado" },
+  newclient_section_request: { en: "Your Request", nl: "Je Aanvraag", es: "Tu Solicitud" },
+  newclient_section_finally: { en: "Finally", nl: "Tot Slot", es: "Finalmente" },
+
+  newclient_label_address: { en: "Address in Amsterdam", nl: "Adres in Amsterdam", es: "Dirección en Ámsterdam" },
+  newclient_placeholder_address: { en: "Street, number, and postcode", nl: "Straat, huisnummer en postcode", es: "Calle, número y código postal" },
+
+  newclient_label_pet_name: { en: "Pet Name", nl: "Naam Huisdier", es: "Nombre de la Mascota" },
+  newclient_placeholder_pet_name: { en: "Your pet's name", nl: "De naam van je huisdier", es: "El nombre de tu mascota" },
+  newclient_label_species: { en: "Species", nl: "Diersoort", es: "Especie" },
+  newclient_option_dog: { en: "Dog", nl: "Hond", es: "Perro" },
+  newclient_option_cat: { en: "Cat", nl: "Kat", es: "Gato" },
+  newclient_option_other: { en: "Other", nl: "Anders", es: "Otro" },
+  newclient_label_breed: { en: "Breed", nl: "Ras", es: "Raza" },
+  newclient_placeholder_breed: { en: "Your pet's breed", nl: "Het ras van je huisdier", es: "La raza de tu mascota" },
+  newclient_label_age: { en: "Age", nl: "Leeftijd", es: "Edad" },
+  newclient_placeholder_age: { en: "For example 3 years", nl: "Bijvoorbeeld 3 jaar", es: "Por ejemplo 3 años" },
+  newclient_label_spayed: { en: "Spayed or Neutered", nl: "Gesteriliseerd of Gecastreerd", es: "Esterilizado o Castrado" },
+  newclient_option_yes: { en: "Yes", nl: "Ja", es: "Sí" },
+  newclient_option_no: { en: "No", nl: "Nee", es: "No" },
+  newclient_option_notsure: { en: "Not Sure", nl: "Niet Zeker", es: "No Estoy Seguro" },
+
+  newclient_label_vet_clinic: { en: "Vet Clinic Name", nl: "Naam Dierenarts", es: "Nombre de la Clínica Veterinaria" },
+  newclient_placeholder_vet_clinic: { en: "Your vet clinic's name", nl: "De naam van je dierenarts", es: "El nombre de tu clínica veterinaria" },
+  newclient_label_vet_phone: { en: "Vet Clinic Phone", nl: "Telefoon Dierenarts", es: "Teléfono de la Clínica Veterinaria" },
+  newclient_placeholder_vet_phone: { en: "Your vet clinic's phone number", nl: "Het telefoonnummer van je dierenarts", es: "El número de teléfono de tu clínica veterinaria" },
+  newclient_label_medications: { en: "Medications and Allergies", nl: "Medicatie en Allergieën", es: "Medicamentos y Alergias" },
+  newclient_placeholder_medications: { en: "List any medications or allergies", nl: "Vermeld eventuele medicatie of allergieën", es: "Enumera cualquier medicamento o alergia" },
+  newclient_label_routine: { en: "Feeding and Walking Routine", nl: "Voeding en Uitlaatroutine", es: "Rutina de Alimentación y Paseo" },
+  newclient_placeholder_routine: { en: "Describe a typical day for your pet", nl: "Beschrijf een typische dag voor je huisdier", es: "Describe un día típico para tu mascota" },
+  newclient_label_behavior: { en: "Behavior Notes", nl: "Opmerkingen over Gedrag", es: "Notas de Comportamiento" },
+  newclient_placeholder_behavior: { en: "Reactivity, fears, or anything I should know", nl: "Reactiviteit, angsten of iets anders dat ik moet weten", es: "Reactividad, miedos o algo que deba saber" },
+
+  newclient_label_how_heard: { en: "How Did You Hear About Us", nl: "Hoe Heb Je Ons Gevonden", es: "Cómo Nos Conociste" },
+  newclient_placeholder_how_heard: { en: "For example Google, Instagram, or a friend", nl: "Bijvoorbeeld Google, Instagram of een vriend", es: "Por ejemplo Google, Instagram o un amigo" },
+  newclient_label_referred_by: { en: "Who Referred You", nl: "Wie Heeft Je Doorverwezen", es: "Quién Te Refirió" },
+  newclient_placeholder_referred_by: { en: "Optional", nl: "Optioneel", es: "Opcional" },
+  newclient_agree_terms_prefix: { en: "I agree to the", nl: "Ik ga akkoord met de", es: "Acepto los" },
+  newclient_terms_link: { en: "service terms", nl: "servicevoorwaarden", es: "términos del servicio" },
+
+  newclient_submit_btn: { en: "Send Intake Form", nl: "Verstuur Intakeformulier", es: "Enviar Formulario" },
+  newclient_success_heading: { en: "Thank You", nl: "Bedankt", es: "Gracias" },
+  newclient_success_body: { en: "Your intake form has been received. I will be in touch soon to confirm details.", nl: "Je intakeformulier is ontvangen. Ik neem binnenkort contact met je op om de details te bevestigen.", es: "Tu formulario ha sido recibido. Me pondré en contacto contigo pronto para confirmar los detalles." },
+
+  returning_hero_eyebrow: { en: "Returning Client", nl: "Terugkerende Klant", es: "Cliente Recurrente" },
+  returning_hero_title: { en: "Returning Client Form", nl: "Formulier Terugkerende Klant", es: "Formulario de Cliente Recurrente" },
+  returning_hero_lede: { en: "Already part of the De Dierenclub family? Tell me what you need for your next booking.", nl: "Al onderdeel van de De Dierenclub familie? Laat me weten wat je nodig hebt voor je volgende boeking.", es: "¿Ya formas parte de la familia De Dierenclub? Cuéntame qué necesitas para tu próxima reserva." },
+  returning_label_pet_names: { en: "Pet Names", nl: "Namen Huisdieren", es: "Nombres de las Mascotas" },
+  returning_placeholder_pet_names: { en: "Names of the pets I will be caring for", nl: "Namen van de huisdieren waar ik voor zal zorgen", es: "Nombres de las mascotas que cuidaré" },
+  returning_label_changes: { en: "Has Anything Changed Since Last Time", nl: "Is Er Iets Veranderd Sinds de Laatste Keer", es: "Ha Cambiado Algo Desde la Última Vez" },
+  returning_placeholder_changes: { en: "Let me know about any changes to medications, vet, behavior, or address", nl: "Laat me weten of er iets is veranderd in medicatie, dierenarts, gedrag of adres", es: "Avísame si hay cambios en medicamentos, veterinario, comportamiento o dirección" },
+  returning_submit_btn: { en: "Send Request", nl: "Verstuur Aanvraag", es: "Enviar Solicitud" },
+  returning_success_heading: { en: "Thank You", nl: "Bedankt", es: "Gracias" },
+  returning_success_body: { en: "Your request has been received. I will be in touch soon to confirm details.", nl: "Je aanvraag is ontvangen. Ik neem binnenkort contact met je op om de details te bevestigen.", es: "Tu solicitud ha sido recibida. Me pondré en contacto contigo pronto para confirmar los detalles." },
+
+  terms_hero_eyebrow: { en: "Service Terms", nl: "Servicevoorwaarden", es: "Términos del Servicio" },
+  terms_hero_title: { en: "Service Terms", nl: "Servicevoorwaarden", es: "Términos del Servicio" },
+  terms_hero_lede: { en: "Placeholder terms. I will replace this text with the final version.", nl: "Voorlopige voorwaarden. Ik vervang deze tekst later door de definitieve versie.", es: "Términos provisionales. Reemplazaré este texto con la versión final." },
+  terms_placeholder_notice: { en: "This page is placeholder text and will be replaced with final service terms.", nl: "Deze pagina bevat voorlopige tekst en wordt vervangen door definitieve servicevoorwaarden.", es: "Esta página contiene texto provisional y será reemplazada por los términos de servicio finales." },
+  terms_services_heading: { en: "Services", nl: "Diensten", es: "Servicios" },
+  terms_services_body: { en: "Placeholder text describing the services I provide, including dog walking, pet sitting, drop in visits, and grooming add ons.", nl: "Voorlopige tekst over de diensten die ik aanbied, waaronder hondenuitlaatservice, huisoppas, bezoekjes aan huis en extra verzorgingsdiensten.", es: "Texto provisional que describe los servicios que ofrezco, incluyendo paseo de perros, cuidado de mascotas, visitas a domicilio y servicios adicionales de aseo." },
+  terms_cancellations_heading: { en: "Cancellations", nl: "Annuleringen", es: "Cancelaciones" },
+  terms_cancellations_body: { en: "Placeholder text describing cancellation windows, notice periods, and any fees that may apply.", nl: "Voorlopige tekst over annuleringstermijnen, opzegtermijnen en eventuele kosten die van toepassing kunnen zijn.", es: "Texto provisional que describe los plazos de cancelación, los periodos de aviso y cualquier tarifa que pueda aplicarse." },
+  terms_emergencies_heading: { en: "Emergencies", nl: "Noodgevallen", es: "Emergencias" },
+  terms_emergencies_body: { en: "Placeholder text describing how emergencies are handled, including contacting a veterinarian and reaching you as the owner.", nl: "Voorlopige tekst over hoe noodgevallen worden afgehandeld, inclusief het contacteren van een dierenarts en het bereiken van jou als eigenaar.", es: "Texto provisional que describe cómo se manejan las emergencias, incluyendo contactar a un veterinario y comunicarme contigo como propietario." },
+  terms_liability_heading: { en: "Liability", nl: "Aansprakelijkheid", es: "Responsabilidad" },
+  terms_liability_body: { en: "Placeholder text describing liability limits and responsibilities between De Dierenclub and the pet owner.", nl: "Voorlopige tekst over aansprakelijkheidslimieten en verantwoordelijkheden tussen De Dierenclub en de eigenaar van het huisdier.", es: "Texto provisional que describe los límites de responsabilidad entre De Dierenclub y el dueño de la mascota." },
+  terms_payment_heading: { en: "Payment", nl: "Betaling", es: "Pago" },
+  terms_payment_body: { en: "Placeholder text describing accepted payment methods, invoicing, and payment timing.", nl: "Voorlopige tekst over geaccepteerde betaalmethoden, facturering en betalingstermijnen.", es: "Texto provisional que describe los métodos de pago aceptados, la facturación y los plazos de pago." }
 };
 
 function applyLanguage(lang) {
@@ -246,6 +346,54 @@ if (contactForm) {
   });
 }
 
+/* ---------- Intake forms (new client / returning client) ---------- */
+function initIntakeForm(formId, wrapId, successId) {
+  const form = document.getElementById(formId);
+  if (!form) return;
+
+  const wrap = document.getElementById(wrapId);
+  const success = document.getElementById(successId);
+  const note = form.querySelector('.form-note');
+  const submitBtn = form.querySelector('button[type="submit"]');
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    const honeypot = form.querySelector('input[name="website"]');
+    if (honeypot && honeypot.value) {
+      wrap.hidden = true;
+      success.hidden = false;
+      return;
+    }
+
+    submitBtn.disabled = true;
+    if (note) note.textContent = translations.intake_sending[currentLang()];
+
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { Accept: 'application/json' }
+    })
+      .then((response) => {
+        if (response.ok) {
+          wrap.hidden = true;
+          success.hidden = false;
+        } else if (note) {
+          note.textContent = translations.intake_error[currentLang()];
+        }
+      })
+      .catch(() => {
+        if (note) note.textContent = translations.intake_error[currentLang()];
+      })
+      .finally(() => {
+        submitBtn.disabled = false;
+      });
+  });
+}
+
+initIntakeForm('newClientForm', 'newClientFormWrap', 'newClientSuccess');
+initIntakeForm('returningClientForm', 'returningClientFormWrap', 'returningClientSuccess');
+
 /* ---------- Floating bar scroll state ---------- */
 const floatingBar = document.querySelector('.floating-bar');
 if (floatingBar && document.querySelector('.hero')) {
@@ -304,6 +452,43 @@ if (menuToggle && navOverlay) {
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && navOverlay.classList.contains('is-open')) {
       closeMenu();
+    }
+  });
+}
+
+/* ---------- Availability popup ---------- */
+const availabilityModal = document.getElementById('availabilityModal');
+if (availabilityModal) {
+  const availabilityClose = document.getElementById('availabilityModalClose');
+  const availabilityDismiss = document.getElementById('availabilityModalDismiss');
+  const AVAILABILITY_KEY = 'ddc_availability_popup_seen_dec2026';
+
+  function closeAvailabilityModal() {
+    availabilityModal.classList.remove('is-open');
+    document.body.classList.remove('modal-open');
+    availabilityModal.setAttribute('aria-hidden', 'true');
+    try { sessionStorage.setItem(AVAILABILITY_KEY, '1'); } catch (e) {}
+  }
+
+  let alreadySeen = false;
+  try { alreadySeen = sessionStorage.getItem(AVAILABILITY_KEY) === '1'; } catch (e) {}
+
+  if (!alreadySeen) {
+    availabilityModal.classList.add('is-open');
+    document.body.classList.add('modal-open');
+    availabilityModal.setAttribute('aria-hidden', 'false');
+  }
+
+  if (availabilityClose) availabilityClose.addEventListener('click', closeAvailabilityModal);
+  if (availabilityDismiss) availabilityDismiss.addEventListener('click', closeAvailabilityModal);
+
+  availabilityModal.addEventListener('click', (event) => {
+    if (event.target === availabilityModal) closeAvailabilityModal();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && availabilityModal.classList.contains('is-open')) {
+      closeAvailabilityModal();
     }
   });
 }

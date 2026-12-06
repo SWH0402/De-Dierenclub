@@ -17,6 +17,15 @@
 </head>
 <body>
 
+<div class="availability-modal" id="availabilityModal" role="dialog" aria-modal="true" aria-labelledby="availabilityModalTitle" aria-hidden="true">
+  <div class="availability-modal-card">
+    <button type="button" class="availability-modal-close" id="availabilityModalClose" data-i18n-aria-label="availability_popup_close" aria-label="Close">&times;</button>
+    <h3 id="availabilityModalTitle" data-i18n="availability_popup_heading">December Bookings Are Closed</h3>
+    <p data-i18n="availability_popup_body">I am not accepting new requests from December 3rd to January 4th. January spots are filling up, so reach out now to reserve yours. We can't wait to care for your pets in the new year!</p>
+    <button type="button" class="btn btn-primary availability-modal-btn" id="availabilityModalDismiss" data-i18n="availability_popup_btn">Got It</button>
+  </div>
+</div>
+
 <div class="floating-bar">
   <button type="button" class="hamburger" id="menuToggle" aria-expanded="false" aria-controls="navOverlay" data-i18n-aria-label="menu_open" aria-label="Open menu">
     <span></span><span></span><span></span>
@@ -24,8 +33,8 @@
   <a class="floating-brand" href="#home"><span translate="no">De Dierenclub</span></a>
   <div class="floating-right">
     <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="https://www.timetopet.com/portal/dedierenclub/create-account" target="_blank" rel="noopener" data-i18n="header_book_btn">New Client</a>
-      <a class="btn btn-outline btn-sm" href="https://www.timetopet.com/portal/dedierenclub" target="_blank" rel="noopener" data-i18n="header_login_btn">Client Login</a>
+      <a class="btn btn-primary btn-sm" href="new-client.html" data-i18n="header_book_btn">New Client</a>
+      <a class="btn btn-outline btn-sm" href="returning-client.html" data-i18n="header_login_btn">Client Login</a>
     </div>
     <div class="lang-toggle" role="group" aria-label="Language selector">
       <button type="button" class="lang-btn active" id="langEnBtn" data-lang="en" aria-pressed="true">EN</button>
@@ -229,8 +238,8 @@
         <p data-i18n="book_lede">Whether it's your first time booking or you're a familiar face, getting started takes less than a minute.</p>
       </div>
       <div class="btn-pair">
-        <a class="btn btn-primary" href="https://www.timetopet.com/portal/dedierenclub/create-account" target="_blank" rel="noopener" data-i18n="cta_new_client_btn">New Client? Book Now</a>
-        <a class="btn btn-outline" href="https://www.timetopet.com/portal/dedierenclub" target="_blank" rel="noopener" data-i18n="cta_returning_client_btn">Returning Client? Log In</a>
+        <a class="btn btn-primary" href="new-client.html" data-i18n="cta_new_client_btn">New Client? Book Now</a>
+        <a class="btn btn-outline" href="returning-client.html" data-i18n="cta_returning_client_btn">Returning Client? Log In</a>
       </div>
     </div>
   </section>

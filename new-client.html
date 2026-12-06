@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">New Client Intake | De Dierenclub Pet Sitting Amsterdam</title>
+<meta id="metaDescription" name="description" content="Tell me about you and your pet so I can prepare for your first booking with De Dierenclub Pet Sitting in Amsterdam.">
+<script>
+  window.PAGE_META = {
+    en: {
+      title: "New Client Intake | De Dierenclub Pet Sitting Amsterdam",
+      description: "Tell me about you and your pet so I can prepare for your first booking with De Dierenclub Pet Sitting in Amsterdam."
+    },
+    nl: {
+      title: "Nieuwe Klant Intake | De Dierenclub Pet Sitting Amsterdam",
+      description: "Vertel me over jou en je huisdier zodat ik me kan voorbereiden op je eerste boeking bij De Dierenclub Pet Sitting."
+    },
+    es: {
+      title: "Formulario de Cliente Nuevo | De Dierenclub Pet Sitting Ámsterdam",
+      description: "Cuéntame sobre ti y tu mascota para que pueda prepararme para tu primera reserva con De Dierenclub Pet Sitting."
+    }
+  };
+</script>
+<!-- TODO: replace placeholder domain below with the real domain once the site is deployed -->
+<link rel="alternate" hreflang="en" href="https://www.dedierenclubpetsitting.nl/new-client.html">
+<link rel="alternate" hreflang="nl" href="https://www.dedierenclubpetsitting.nl/new-client.html">
+<link rel="alternate" hreflang="es" href="https://www.dedierenclubpetsitting.nl/new-client.html">
+<link rel="alternate" hreflang="x-default" href="https://www.dedierenclubpetsitting.nl/new-client.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="availability-modal" id="availabilityModal" role="dialog" aria-modal="true" aria-labelledby="availabilityModalTitle" aria-hidden="true">
+  <div class="availability-modal-card">
+    <button type="button" class="availability-modal-close" id="availabilityModalClose" data-i18n-aria-label="availability_popup_close" aria-label="Close">&times;</button>
+    <h3 id="availabilityModalTitle" data-i18n="availability_popup_heading">December Bookings Are Closed</h3>
+    <p data-i18n="availability_popup_body">I am not accepting new requests from December 3rd to January 4th. January spots are filling up, so reach out now to reserve yours. We can't wait to care for your pets in the new year!</p>
+    <button type="button" class="btn btn-primary availability-modal-btn" id="availabilityModalDismiss" data-i18n="availability_popup_btn">Got It</button>
+  </div>
+</div>
+
+<div class="floating-bar is-scrolled">
+  <button type="button" class="hamburger" id="menuToggle" aria-expanded="false" aria-controls="navOverlay" data-i18n-aria-label="menu_open" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <a class="floating-brand" href="index.html#home"><span translate="no">De Dierenclub</span></a>
+  <div class="floating-right">
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm" href="new-client.html" data-i18n="header_book_btn">New Client</a>
+      <a class="btn btn-outline btn-sm" href="returning-client.html" data-i18n="header_login_btn">Client Login</a>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language selector">
+      <button type="button" class="lang-btn active" id="langEnBtn" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang-btn" id="langNlBtn" data-lang="nl" aria-pressed="false">NL</button>
+      <button type="button" class="lang-btn" id="langEsBtn" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</div>
+
+<nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <button type="button" class="hamburger" id="menuClose" style="position:absolute; top:28px; left:32px;" data-i18n-aria-label="menu_close" aria-label="Close menu">
+    <span style="transform:translateY(8px) rotate(45deg);"></span>
+    <span style="opacity:0;"></span>
+    <span style="transform:translateY(-8px) rotate(-45deg);"></span>
+  </button>
+  <ul class="nav-overlay-links">
+    <li><a href="index.html#home" data-i18n="nav_home">Home</a></li>
+    <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
+    <li><a href="index.html#about" data-i18n="nav_about">About</a></li>
+    <li><a href="pricing.html" data-i18n="nav_pricing">Pricing</a></li>
+    <li><a href="index.html#book" data-i18n="nav_book">Book</a></li>
+    <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section class="pricing-hero">
+    <div class="container">
+      <span class="eyebrow" data-i18n="newclient_hero_eyebrow">New Client</span>
+      <h1 data-i18n="newclient_hero_title">New Client Intake</h1>
+      <p data-i18n="newclient_hero_lede">Tell me about you and your pet so your first booking goes smoothly.</p>
+    </div>
+  </section>
+
+  <section class="section intake-section reveal-target">
+    <div class="container">
+
+      <div id="newClientFormWrap">
+        <form class="intake-form" id="newClientForm" action="https://submit-form.com/kvxPLEHY9" method="POST">
+          <input type="hidden" name="_subject" value="New client intake from dedierenclub.nl">
+          <input type="hidden" name="_redirect" value="false">
+          <input type="hidden" name="form_type" value="new_client">
+
+          <div class="intake-honeypot" aria-hidden="true">
+            <label for="newClientWebsite">Website</label>
+            <input type="text" id="newClientWebsite" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="intake-group">
+            <h2 class="intake-group-title" data-i18n="newclient_section_about_you">About You</h2>
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="name" data-i18n="intake_label_name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" data-i18n-placeholder="intake_placeholder_name" required>
+              </div>
+              <div class="form-row">
+                <label for="phone" data-i18n="intake_label_phone">Phone or WhatsApp</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone or WhatsApp number" data-i18n-placeholder="intake_placeholder_phone" required>
+              </div>
+              <div class="form-row">
+                <label for="email" data-i18n="intake_label_email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" data-i18n-placeholder="intake_placeholder_email" required>
+              </div>
+              <div class="form-row">
+                <label for="address" data-i18n="newclient_label_address">Address in Amsterdam</label>
+                <input type="text" id="address" name="address" placeholder="Street, number, and postcode" data-i18n-placeholder="newclient_placeholder_address" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="intake-group">
+            <h2 class="intake-group-title" data-i18n="newclient_section_about_pet">About Your Pet</h2>
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="pet_name" data-i18n="newclient_label_pet_name">Pet Name</label>
+                <input type="text" id="pet_name" name="pet_name" placeholder="Your pet's name" data-i18n-placeholder="newclient_placeholder_pet_name" required>
+              </div>
+              <div class="form-row">
+                <label for="species" data-i18n="newclient_label_species">Species</label>
+                <select id="species" name="species" required>
+                  <option value="" data-i18n="intake_option_select">Please choose</option>
+                  <option value="Dog" data-i18n="newclient_option_dog">Dog</option>
+                  <option value="Cat" data-i18n="newclient_option_cat">Cat</option>
+                  <option value="Other" data-i18n="newclient_option_other">Other</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="breed"><span data-i18n="newclient_label_breed">Breed</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <input type="text" id="breed" name="breed" placeholder="Your pet's breed" data-i18n-placeholder="newclient_placeholder_breed">
+              </div>
+              <div class="form-row">
+                <label for="age"><span data-i18n="newclient_label_age">Age</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <input type="text" id="age" name="age" placeholder="For example 3 years" data-i18n-placeholder="newclient_placeholder_age">
+              </div>
+              <div class="form-row form-row-full">
+                <label for="spayed_neutered"><span data-i18n="newclient_label_spayed">Spayed or Neutered</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <select id="spayed_neutered" name="spayed_neutered">
+                  <option value="" data-i18n="intake_option_select">Please choose</option>
+                  <option value="Yes" data-i18n="newclient_option_yes">Yes</option>
+                  <option value="No" data-i18n="newclient_option_no">No</option>
+                  <option value="Not Sure" data-i18n="newclient_option_notsure">Not Sure</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="intake-group">
+            <h2 class="intake-group-title" data-i18n="newclient_section_health">Health and Care</h2>
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="vet_clinic"><span data-i18n="newclient_label_vet_clinic">Vet Clinic Name</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <input type="text" id="vet_clinic" name="vet_clinic" placeholder="Your vet clinic's name" data-i18n-placeholder="newclient_placeholder_vet_clinic">
+              </div>
+              <div class="form-row">
+                <label for="vet_phone"><span data-i18n="newclient_label_vet_phone">Vet Clinic Phone</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <input type="tel" id="vet_phone" name="vet_phone" placeholder="Your vet clinic's phone number" data-i18n-placeholder="newclient_placeholder_vet_phone">
+              </div>
+              <div class="form-row form-row-full">
+                <label for="medications_allergies"><span data-i18n="newclient_label_medications">Medications and Allergies</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <textarea id="medications_allergies" name="medications_allergies" rows="3" placeholder="List any medications or allergies" data-i18n-placeholder="newclient_placeholder_medications"></textarea>
+              </div>
+              <div class="form-row form-row-full">
+                <label for="routine"><span data-i18n="newclient_label_routine">Feeding and Walking Routine</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <textarea id="routine" name="routine" rows="3" placeholder="Describe a typical day for your pet" data-i18n-placeholder="newclient_placeholder_routine"></textarea>
+              </div>
+              <div class="form-row form-row-full">
+                <label for="behavior_notes"><span data-i18n="newclient_label_behavior">Behavior Notes</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <textarea id="behavior_notes" name="behavior_notes" rows="3" placeholder="Reactivity, fears, or anything I should know" data-i18n-placeholder="newclient_placeholder_behavior"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="intake-group">
+            <h2 class="intake-group-title" data-i18n="newclient_section_request">Your Request</h2>
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="service_needed" data-i18n="intake_label_service">Service Needed</label>
+                <select id="service_needed" name="service_needed" required>
+                  <option value="" data-i18n="intake_option_select">Please choose</option>
+                  <option value="Dog Walking" data-i18n="service_walking_title">Dog Walking</option>
+                  <option value="Pet Sitting" data-i18n="service_petsitting_title">Pet Sitting</option>
+                  <option value="Drop-in Visits" data-i18n="service_dropin_title">Drop-in Visits</option>
+                  <option value="Grooming" data-i18n="service_grooming_title">Grooming</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="start_date" data-i18n="intake_label_start_date">Start Date</label>
+                <input type="date" id="start_date" name="start_date" required>
+              </div>
+              <div class="form-row">
+                <label for="end_date"><span data-i18n="intake_label_end_date">End Date</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <input type="date" id="end_date" name="end_date">
+              </div>
+              <div class="form-row form-row-full">
+                <label for="request_notes"><span data-i18n="intake_label_request_notes">Anything Else</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <textarea id="request_notes" name="request_notes" rows="3" placeholder="Share any extra details about your request" data-i18n-placeholder="intake_placeholder_request_notes"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="intake-group">
+            <h2 class="intake-group-title" data-i18n="newclient_section_finally">Finally</h2>
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="how_heard"><span data-i18n="newclient_label_how_heard">How Did You Hear About Us</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <input type="text" id="how_heard" name="how_heard" placeholder="For example Google, Instagram, or a friend" data-i18n-placeholder="newclient_placeholder_how_heard">
+              </div>
+              <div class="form-row">
+                <label for="referred_by"><span data-i18n="newclient_label_referred_by">Who Referred You</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                <input type="text" id="referred_by" name="referred_by" placeholder="Optional" data-i18n-placeholder="newclient_placeholder_referred_by">
+              </div>
+            </div>
+
+            <div class="intake-checks">
+              <label class="intake-check">
+                <input type="checkbox" name="agree_terms" required>
+                <span><span data-i18n="newclient_agree_terms_prefix">I agree to the</span> <a href="terms.html" target="_blank" rel="noopener" data-i18n="newclient_terms_link">service terms</a></span>
+              </label>
+              <label class="intake-check">
+                <input type="checkbox" name="agree_data" required>
+                <span data-i18n="intake_agree_data">I consent to De Dierenclub storing these details to provide care for my pet</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary intake-submit" data-i18n="newclient_submit_btn">Send Intake Form</button>
+          <p class="form-note" id="newClientNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="intake-success" id="newClientSuccess" hidden>
+        <h2 data-i18n="newclient_success_heading">Thank You</h2>
+        <p data-i18n="newclient_success_body">Your intake form has been received. I will be in touch soon to confirm details.</p>
+        <a class="btn btn-primary" href="index.html" data-i18n="back_home_btn">Back to Home</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><span translate="no">De Dierenclub</span> Pet Sitting · <span data-i18n="footer_text">Serving Amsterdam, Netherlands 🐾</span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
