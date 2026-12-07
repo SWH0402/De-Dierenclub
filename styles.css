@@ -1517,6 +1517,69 @@ img {
   font-weight: 600;
 }
 
+.pet-block {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--bg);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.pet-block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.pet-block-title {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.pet-remove-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--white);
+  color: var(--ink-soft);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.pet-remove-btn:hover {
+  border-color: var(--forest);
+  color: var(--forest);
+}
+
+.add-pet-btn {
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .pet-block {
+    padding: 22px 18px;
+  }
+
+  .pet-block-header {
+    flex-wrap: wrap;
+  }
+
+  .add-pet-btn {
+    width: 100%;
+  }
+}
+
 .intake-submit {
   width: 100%;
 }

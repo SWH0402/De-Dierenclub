@@ -124,38 +124,60 @@
 
           <div class="intake-group">
             <h2 class="intake-group-title" data-i18n="newclient_section_about_pet">About Your Pet</h2>
-            <div class="form-grid">
-              <div class="form-row">
-                <label for="pet_name" data-i18n="newclient_label_pet_name">Pet Name</label>
-                <input type="text" id="pet_name" name="pet_name" placeholder="Your pet's name" data-i18n-placeholder="newclient_placeholder_pet_name" required>
-              </div>
-              <div class="form-row">
-                <label for="species" data-i18n="newclient_label_species">Species</label>
-                <select id="species" name="species" required>
-                  <option value="" data-i18n="intake_option_select">Please choose</option>
-                  <option value="Dog" data-i18n="newclient_option_dog">Dog</option>
-                  <option value="Cat" data-i18n="newclient_option_cat">Cat</option>
-                  <option value="Other" data-i18n="newclient_option_other">Other</option>
-                </select>
-              </div>
-              <div class="form-row">
-                <label for="breed"><span data-i18n="newclient_label_breed">Breed</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
-                <input type="text" id="breed" name="breed" placeholder="Your pet's breed" data-i18n-placeholder="newclient_placeholder_breed">
-              </div>
-              <div class="form-row">
-                <label for="age"><span data-i18n="newclient_label_age">Age</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
-                <input type="text" id="age" name="age" placeholder="For example 3 years" data-i18n-placeholder="newclient_placeholder_age">
-              </div>
-              <div class="form-row form-row-full">
-                <label for="spayed_neutered"><span data-i18n="newclient_label_spayed">Spayed or Neutered</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
-                <select id="spayed_neutered" name="spayed_neutered">
-                  <option value="" data-i18n="intake_option_select">Please choose</option>
-                  <option value="Yes" data-i18n="newclient_option_yes">Yes</option>
-                  <option value="No" data-i18n="newclient_option_no">No</option>
-                  <option value="Not Sure" data-i18n="newclient_option_notsure">Not Sure</option>
-                </select>
+
+            <div id="petBlocksContainer">
+              <div class="pet-block" data-pet-index="1">
+                <div class="pet-block-header">
+                  <h3 class="pet-block-title"><span data-i18n="newclient_pet_label">Pet</span> <span class="pet-block-number">1</span></h3>
+                </div>
+                <div class="form-grid">
+                  <div class="form-row">
+                    <label for="pet_1_name" data-i18n="newclient_label_pet_name">Pet Name</label>
+                    <input type="text" id="pet_1_name" name="pet_1_name" placeholder="Your pet's name" data-i18n-placeholder="newclient_placeholder_pet_name" required>
+                  </div>
+                  <div class="form-row">
+                    <label for="pet_1_species" data-i18n="newclient_label_species">Species</label>
+                    <select id="pet_1_species" name="pet_1_species" required>
+                      <option value="" data-i18n="intake_option_select">Please choose</option>
+                      <option value="Dog" data-i18n="newclient_option_dog">Dog</option>
+                      <option value="Cat" data-i18n="newclient_option_cat">Cat</option>
+                      <option value="Other" data-i18n="newclient_option_other">Other</option>
+                    </select>
+                  </div>
+                  <div class="form-row">
+                    <label for="pet_1_breed"><span data-i18n="newclient_label_breed">Breed</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                    <input type="text" id="pet_1_breed" name="pet_1_breed" placeholder="Your pet's breed" data-i18n-placeholder="newclient_placeholder_breed">
+                  </div>
+                  <div class="form-row">
+                    <label for="pet_1_age"><span data-i18n="newclient_label_age">Age</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                    <input type="text" id="pet_1_age" name="pet_1_age" placeholder="For example 3 years" data-i18n-placeholder="newclient_placeholder_age">
+                  </div>
+                  <div class="form-row form-row-full">
+                    <label for="pet_1_spayed_neutered"><span data-i18n="newclient_label_spayed">Spayed or Neutered</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                    <select id="pet_1_spayed_neutered" name="pet_1_spayed_neutered">
+                      <option value="" data-i18n="intake_option_select">Please choose</option>
+                      <option value="Yes" data-i18n="newclient_option_yes">Yes</option>
+                      <option value="No" data-i18n="newclient_option_no">No</option>
+                      <option value="Not Sure" data-i18n="newclient_option_notsure">Not Sure</option>
+                    </select>
+                  </div>
+                  <div class="form-row form-row-full">
+                    <label for="pet_1_medications_allergies"><span data-i18n="newclient_label_medications">Medications and Allergies</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                    <textarea id="pet_1_medications_allergies" name="pet_1_medications_allergies" rows="3" placeholder="List any medications or allergies" data-i18n-placeholder="newclient_placeholder_medications"></textarea>
+                  </div>
+                  <div class="form-row form-row-full">
+                    <label for="pet_1_routine"><span data-i18n="newclient_label_routine">Feeding and Walking Routine</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                    <textarea id="pet_1_routine" name="pet_1_routine" rows="3" placeholder="Describe a typical day for your pet" data-i18n-placeholder="newclient_placeholder_routine"></textarea>
+                  </div>
+                  <div class="form-row form-row-full">
+                    <label for="pet_1_behavior_notes"><span data-i18n="newclient_label_behavior">Behavior Notes</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+                    <textarea id="pet_1_behavior_notes" name="pet_1_behavior_notes" rows="3" placeholder="Reactivity, fears, or anything I should know" data-i18n-placeholder="newclient_placeholder_behavior"></textarea>
+                  </div>
+                </div>
               </div>
             </div>
+
+            <button type="button" class="btn btn-outline add-pet-btn" id="addPetBtn" data-i18n="newclient_add_pet">Add Another Pet</button>
           </div>
 
           <div class="intake-group">
@@ -168,18 +190,6 @@
               <div class="form-row">
                 <label for="vet_phone"><span data-i18n="newclient_label_vet_phone">Vet Clinic Phone</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
                 <input type="tel" id="vet_phone" name="vet_phone" placeholder="Your vet clinic's phone number" data-i18n-placeholder="newclient_placeholder_vet_phone">
-              </div>
-              <div class="form-row form-row-full">
-                <label for="medications_allergies"><span data-i18n="newclient_label_medications">Medications and Allergies</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
-                <textarea id="medications_allergies" name="medications_allergies" rows="3" placeholder="List any medications or allergies" data-i18n-placeholder="newclient_placeholder_medications"></textarea>
-              </div>
-              <div class="form-row form-row-full">
-                <label for="routine"><span data-i18n="newclient_label_routine">Feeding and Walking Routine</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
-                <textarea id="routine" name="routine" rows="3" placeholder="Describe a typical day for your pet" data-i18n-placeholder="newclient_placeholder_routine"></textarea>
-              </div>
-              <div class="form-row form-row-full">
-                <label for="behavior_notes"><span data-i18n="newclient_label_behavior">Behavior Notes</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
-                <textarea id="behavior_notes" name="behavior_notes" rows="3" placeholder="Reactivity, fears, or anything I should know" data-i18n-placeholder="newclient_placeholder_behavior"></textarea>
               </div>
             </div>
           </div>

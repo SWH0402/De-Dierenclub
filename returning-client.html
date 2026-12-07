@@ -118,6 +118,16 @@
                 <label for="r_pet_names" data-i18n="returning_label_pet_names">Pet Names</label>
                 <input type="text" id="r_pet_names" name="pet_names" placeholder="Names of the pets I will be caring for" data-i18n-placeholder="returning_placeholder_pet_names" required>
               </div>
+              <div class="form-row form-row-full">
+                <label class="intake-check">
+                  <input type="checkbox" id="r_new_pet_check" name="has_new_pet">
+                  <span data-i18n="returning_new_pet_check">I have a new pet to add</span>
+                </label>
+              </div>
+              <div class="form-row form-row-full" id="r_new_pet_details_row" hidden>
+                <label for="r_new_pet_details" data-i18n="returning_label_new_pet_details">Tell Us About Your New Pet</label>
+                <textarea id="r_new_pet_details" name="new_pet_details" rows="3" placeholder="Name, species, breed, age, medications, and behavior notes" data-i18n-placeholder="returning_placeholder_new_pet_details"></textarea>
+              </div>
               <div class="form-row">
                 <label for="r_service_needed" data-i18n="intake_label_service">Service Needed</label>
                 <select id="r_service_needed" name="service_needed" required>

@@ -196,6 +196,10 @@ const translations = {
   newclient_label_address: { en: "Address in Amsterdam", nl: "Adres in Amsterdam", es: "Dirección en Ámsterdam" },
   newclient_placeholder_address: { en: "Street, number, and postcode", nl: "Straat, huisnummer en postcode", es: "Calle, número y código postal" },
 
+  newclient_pet_label: { en: "Pet", nl: "Huisdier", es: "Mascota" },
+  newclient_add_pet: { en: "Add Another Pet", nl: "Voeg Nog een Huisdier Toe", es: "Añadir Otra Mascota" },
+  newclient_remove_pet: { en: "Remove this pet", nl: "Verwijder dit huisdier", es: "Eliminar esta mascota" },
+
   newclient_label_pet_name: { en: "Pet Name", nl: "Naam Huisdier", es: "Nombre de la Mascota" },
   newclient_placeholder_pet_name: { en: "Your pet's name", nl: "De naam van je huisdier", es: "El nombre de tu mascota" },
   newclient_label_species: { en: "Species", nl: "Diersoort", es: "Especie" },
@@ -237,6 +241,9 @@ const translations = {
   returning_hero_title: { en: "Returning Client Form", nl: "Formulier Terugkerende Klant", es: "Formulario de Cliente Recurrente" },
   returning_hero_lede: { en: "Already part of the De Dierenclub family? Tell me what you need for your next booking.", nl: "Al onderdeel van de De Dierenclub familie? Laat me weten wat je nodig hebt voor je volgende boeking.", es: "¿Ya formas parte de la familia De Dierenclub? Cuéntame qué necesitas para tu próxima reserva." },
   returning_label_pet_names: { en: "Pet Names", nl: "Namen Huisdieren", es: "Nombres de las Mascotas" },
+  returning_new_pet_check: { en: "I have a new pet to add", nl: "Ik heb een nieuw huisdier om toe te voegen", es: "Tengo una nueva mascota para añadir" },
+  returning_label_new_pet_details: { en: "Tell Us About Your New Pet", nl: "Vertel Ons Over Je Nieuwe Huisdier", es: "Cuéntanos Sobre Tu Nueva Mascota" },
+  returning_placeholder_new_pet_details: { en: "Name, species, breed, age, medications, and behavior notes", nl: "Naam, diersoort, ras, leeftijd, medicatie en opmerkingen over gedrag", es: "Nombre, especie, raza, edad, medicamentos y notas de comportamiento" },
   returning_placeholder_pet_names: { en: "Names of the pets I will be caring for", nl: "Namen van de huisdieren waar ik voor zal zorgen", es: "Nombres de las mascotas que cuidaré" },
   returning_label_changes: { en: "Has Anything Changed Since Last Time", nl: "Is Er Iets Veranderd Sinds de Laatste Keer", es: "Ha Cambiado Algo Desde la Última Vez" },
   returning_placeholder_changes: { en: "Let me know about any changes to medications, vet, behavior, or address", nl: "Laat me weten of er iets is veranderd in medicatie, dierenarts, gedrag of adres", es: "Avísame si hay cambios en medicamentos, veterinario, comportamiento o dirección" },
@@ -393,6 +400,113 @@ function initIntakeForm(formId, wrapId, successId) {
 
 initIntakeForm('newClientForm', 'newClientFormWrap', 'newClientSuccess');
 initIntakeForm('returningClientForm', 'returningClientFormWrap', 'returningClientSuccess');
+
+/* ---------- Returning client: new pet toggle ---------- */
+const newPetCheck = document.getElementById('r_new_pet_check');
+const newPetDetailsRow = document.getElementById('r_new_pet_details_row');
+if (newPetCheck && newPetDetailsRow) {
+  newPetCheck.addEventListener('change', () => {
+    newPetDetailsRow.hidden = !newPetCheck.checked;
+  });
+}
+
+/* ---------- New client: repeatable pet blocks ---------- */
+const petBlocksContainer = document.getElementById('petBlocksContainer');
+const addPetBtn = document.getElementById('addPetBtn');
+const MAX_PETS = 4;
+
+function buildPetBlock(n) {
+  const block = document.createElement('div');
+  block.className = 'pet-block';
+  block.dataset.petIndex = String(n);
+  block.innerHTML = `
+    <div class="pet-block-header">
+      <h3 class="pet-block-title"><span data-i18n="newclient_pet_label">Pet</span> <span class="pet-block-number">${n}</span></h3>
+      <button type="button" class="pet-remove-btn" data-i18n="newclient_remove_pet">Remove this pet</button>
+    </div>
+    <div class="form-grid">
+      <div class="form-row">
+        <label for="pet_${n}_name"><span data-i18n="newclient_label_pet_name">Pet Name</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <input type="text" id="pet_${n}_name" name="pet_${n}_name" placeholder="Your pet's name" data-i18n-placeholder="newclient_placeholder_pet_name">
+      </div>
+      <div class="form-row">
+        <label for="pet_${n}_species"><span data-i18n="newclient_label_species">Species</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <select id="pet_${n}_species" name="pet_${n}_species">
+          <option value="" data-i18n="intake_option_select">Please choose</option>
+          <option value="Dog" data-i18n="newclient_option_dog">Dog</option>
+          <option value="Cat" data-i18n="newclient_option_cat">Cat</option>
+          <option value="Other" data-i18n="newclient_option_other">Other</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="pet_${n}_breed"><span data-i18n="newclient_label_breed">Breed</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <input type="text" id="pet_${n}_breed" name="pet_${n}_breed" placeholder="Your pet's breed" data-i18n-placeholder="newclient_placeholder_breed">
+      </div>
+      <div class="form-row">
+        <label for="pet_${n}_age"><span data-i18n="newclient_label_age">Age</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <input type="text" id="pet_${n}_age" name="pet_${n}_age" placeholder="For example 3 years" data-i18n-placeholder="newclient_placeholder_age">
+      </div>
+      <div class="form-row form-row-full">
+        <label for="pet_${n}_spayed_neutered"><span data-i18n="newclient_label_spayed">Spayed or Neutered</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <select id="pet_${n}_spayed_neutered" name="pet_${n}_spayed_neutered">
+          <option value="" data-i18n="intake_option_select">Please choose</option>
+          <option value="Yes" data-i18n="newclient_option_yes">Yes</option>
+          <option value="No" data-i18n="newclient_option_no">No</option>
+          <option value="Not Sure" data-i18n="newclient_option_notsure">Not Sure</option>
+        </select>
+      </div>
+      <div class="form-row form-row-full">
+        <label for="pet_${n}_medications_allergies"><span data-i18n="newclient_label_medications">Medications and Allergies</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <textarea id="pet_${n}_medications_allergies" name="pet_${n}_medications_allergies" rows="3" placeholder="List any medications or allergies" data-i18n-placeholder="newclient_placeholder_medications"></textarea>
+      </div>
+      <div class="form-row form-row-full">
+        <label for="pet_${n}_routine"><span data-i18n="newclient_label_routine">Feeding and Walking Routine</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <textarea id="pet_${n}_routine" name="pet_${n}_routine" rows="3" placeholder="Describe a typical day for your pet" data-i18n-placeholder="newclient_placeholder_routine"></textarea>
+      </div>
+      <div class="form-row form-row-full">
+        <label for="pet_${n}_behavior_notes"><span data-i18n="newclient_label_behavior">Behavior Notes</span> <span class="optional-tag" data-i18n="optional_tag">(Optional)</span></label>
+        <textarea id="pet_${n}_behavior_notes" name="pet_${n}_behavior_notes" rows="3" placeholder="Reactivity, fears, or anything I should know" data-i18n-placeholder="newclient_placeholder_behavior"></textarea>
+      </div>
+    </div>
+  `;
+  return block;
+}
+
+function currentPetBlocks() {
+  return petBlocksContainer ? Array.from(petBlocksContainer.querySelectorAll('.pet-block')) : [];
+}
+
+function nextAvailablePetIndex() {
+  const used = new Set(currentPetBlocks().map((block) => Number(block.dataset.petIndex)));
+  for (let i = 2; i <= MAX_PETS; i++) {
+    if (!used.has(i)) return i;
+  }
+  return null;
+}
+
+function updateAddPetBtnState() {
+  if (!addPetBtn) return;
+  addPetBtn.hidden = currentPetBlocks().length >= MAX_PETS;
+}
+
+if (petBlocksContainer && addPetBtn) {
+  addPetBtn.addEventListener('click', () => {
+    const index = nextAvailablePetIndex();
+    if (index === null) return;
+    const block = buildPetBlock(index);
+    petBlocksContainer.appendChild(block);
+    applyLanguage(currentLang());
+    updateAddPetBtnState();
+  });
+
+  petBlocksContainer.addEventListener('click', (event) => {
+    const removeBtn = event.target.closest('.pet-remove-btn');
+    if (!removeBtn) return;
+    const block = removeBtn.closest('.pet-block');
+    if (block) block.remove();
+    updateAddPetBtnState();
+  });
+}
 
 /* ---------- Floating bar scroll state ---------- */
 const floatingBar = document.querySelector('.floating-bar');
