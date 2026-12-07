@@ -497,6 +497,7 @@ if (petBlocksContainer && addPetBtn) {
     petBlocksContainer.appendChild(block);
     applyLanguage(currentLang());
     updateAddPetBtnState();
+    block.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
   petBlocksContainer.addEventListener('click', (event) => {
